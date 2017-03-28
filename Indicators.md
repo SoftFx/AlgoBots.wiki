@@ -8,7 +8,7 @@ Output
 Equity(t) = sum( asset[i] * best rate asset_i to XXX ) where t is bar open time
 
 
-###Universal Currency Indicator
+### Universal Currency Indicator
 Input parameters
  * List of currencies (xxx, yyy, zzz) with length N
 Output
