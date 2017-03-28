@@ -15,6 +15,6 @@ Input parameters:
 
 Output:
 * N outputs with function:
- F(currency) = log( xxx_currency rate) + log( yyy_currency rate) + ... + log( zzz_currency rate)
+ F(currency) = log( xxx_currency rate) + log( yyy_currency rate) + ... + log( zzz_currency rate).
 Result can be negative.
 ***
