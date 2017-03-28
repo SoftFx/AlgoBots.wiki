@@ -5,7 +5,7 @@ Input parameters:
 * Base Currency (XXX)
 
 Output:
-* Equity(t) = sum( asset[i] * best rate asset_i to XXX ) where t is bar open time
+* Equity(t) = sum( asset_i * best rate asset_i to XXX ) where t is bar open time
 
 ***
 
