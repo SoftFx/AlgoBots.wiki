@@ -1,20 +1,20 @@
 Welcome to the AlgoBots wiki!
 
 ### Simple Equity Indicator
-Input parameters
+Input parameters:
 * Base Currency (XXX)
 
-_Output:_ 
-Equity(t) = sum( asset[i] * best rate asset_i to XXX ) where t is bar open time
+Output:
+* Equity(t) = sum( asset[i] * best rate asset_i to XXX ) where t is bar open time
 
 ***
 
 ### Universal Currency Indicator
-Input parameters
+Input parameters:
  * List of currencies (xxx, yyy, zzz) with length N
 
-_Output_
- N outputs with function:
+Output:
+* N outputs with function:
  F(currency) = log( xxx_currency rate) + log( yyy_currency rate) + ... + log( zzz_currency rate)
 
 ***
