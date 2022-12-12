@@ -1,6 +1,6 @@
 Welcome to the AlgoBots wiki!
 
-### Simple Equity Indicator
+# Simple Equity Indicator
 Input parameters:
 * Base Currency (XXX)
 
@@ -9,7 +9,7 @@ Output:
 
 ***
 
-### Universal Currency Indicator
+# Universal Currency Indicator
 Input parameters:
  * List of currencies (xxx, yyy, zzz) with length N
 
