@@ -17,6 +17,35 @@
 ![GoogleSheetsAPI](https://github.com/SoftFx/AlgoBots/blob/develop/.github/screens/HowToConnectWithGoogleService/GoogleSheetsApi.png)
 
 # How to create Google Service account?
+
+![CreateCredentialMenu](https://github.com/SoftFx/AlgoBots/blob/develop/.github/screens/HowToConnectWithGoogleService/CreateCredentialMenu.png)
+
+![CreateServiceAccount](https://github.com/SoftFx/AlgoBots/blob/develop/.github/screens/HowToConnectWithGoogleService/CreateServiceAccountMenu.png)
+
+![CreateAccountDialog](https://github.com/SoftFx/AlgoBots/blob/develop/.github/screens/HowToConnectWithGoogleService/CreateAccountDialog.png)
+
+![CreateAccountDialog2](https://github.com/SoftFx/AlgoBots/blob/develop/.github/screens/HowToConnectWithGoogleService/CreateAccountDialog2.png)
+
 # How to generate a Service credentials file?
+
+![NewAccountTable](https://github.com/SoftFx/AlgoBots/blob/develop/.github/screens/HowToConnectWithGoogleService/NewAccountTable.png)
+
+![AddKeyMenu](https://github.com/SoftFx/AlgoBots/blob/develop/.github/screens/HowToConnectWithGoogleService/AddKeyMenu.png)
+
+![NewCredFile](https://github.com/SoftFx/AlgoBots/blob/develop/.github/screens/HowToConnectWithGoogleService/NewCredFile.png)
+
+![SaveKeyFile](https://github.com/SoftFx/AlgoBots/blob/develop/.github/screens/HowToConnectWithGoogleService/SaveKeyFile.png)
+
 # How to setup Google Sheet with Service credentials?
+
+![CopyServiceEmail](https://github.com/SoftFx/AlgoBots/blob/develop/.github/screens/HowToConnectWithGoogleService/CopyServiceEmail.png)
+
+![AddServiceSheet](https://github.com/SoftFx/AlgoBots/blob/develop/.github/screens/HowToConnectWithGoogleService/AddServiceAccToSheet.png)
+
 # How to connect Service credentials to Algo bot?
+
+![CopySheetLink](https://github.com/SoftFx/AlgoBots/blob/develop/.github/screens/HowToConnectWithGoogleService/CopySheetLink.png)
+
+![SetupWindowLink](https://github.com/SoftFx/AlgoBots/blob/develop/.github/screens/HowToConnectWithGoogleService/SetupWindowWithAccLink.png)
+
+![SetCredFile](https://github.com/SoftFx/AlgoBots/blob/develop/.github/screens/HowToConnectWithGoogleService/SetCredFileInSetup.png)
