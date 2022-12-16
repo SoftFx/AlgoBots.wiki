@@ -1,5 +1,11 @@
 # How to login and setup Google Cloud console?
 
+100YearPortfolioBot uses Google Sheets to work. The file stores the settings of the bot and the bot’s status is displayed there.
+
+To launch the bot you need:
+1. Log in to your Google account;
+2. Open the bot file with the default configuration;
+3. Make a copy of the bot file: *File* -> *Make a copy*;
 ![NewProjectButton](https://github.com/SoftFx/AlgoBots/blob/develop/.github/screens/HowToConnectWithGoogleService/NewProjectButton.png)
 
 ![New project](https://github.com/SoftFx/AlgoBots/blob/develop/.github/screens/HowToConnectWithGoogleService/NewProject.png)
