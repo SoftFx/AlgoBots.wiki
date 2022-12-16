@@ -4,23 +4,26 @@
 
 To launch the bot you need:
 1. Log in to your Google account;
-2. Open the bot file with the default configuration;
+2. Open the bot file with the [default configuration](https://docs.google.com/spreadsheets/d/1obLsSavQ6pHnJiQDTDvvBAH3imC9BksAYKd7EzLaWkk/edit#gid=0);
 3. Make a copy of the bot file: **File** -> **Make a copy**.
 
 ![Make a Copy](https://github.com/SoftFx/AlgoBots/blob/develop/.github/screens/HowToConnectWithGoogleService/MakeACopy.PNG)
 
 ![Make a Copy 2](https://github.com/SoftFx/AlgoBots/blob/develop/.github/screens/HowToConnectWithGoogleService/MakeACopy2.PNG)
 
-4.Configure access to the bot file: **File -> Share -> Share with others**.
+4. Configure access to the bot file: **File -> Share -> Share with others**.
 
 ![Share with others](https://github.com/SoftFx/AlgoBots/blob/develop/.github/screens/HowToConnectWithGoogleService/ShareWithOthers.PNG)
 
-5.In the “General access”, select **Anyone with the link** and the **Viewer** role.
+5. In the “General access”, select **Anyone with the link** and the **Viewer** role.
 
 ![Manage Access](https://github.com/SoftFx/AlgoBots/blob/develop/.github/screens/HowToConnectWithGoogleService/GeneralAccess.PNG)
 
+6. Open the [Google Cloud console](https://console.cloud.google.com/) (Google account must be logged in).
+7. Click **Select a project** -> **NEW PROJECT**.
 ![NewProjectButton](https://github.com/SoftFx/AlgoBots/blob/develop/.github/screens/HowToConnectWithGoogleService/NewProjectButton.png)
 
+8. Fill in the **Project name** field and click **CREATE**.
 ![New project](https://github.com/SoftFx/AlgoBots/blob/develop/.github/screens/HowToConnectWithGoogleService/NewProject.png)
 
 # How to enable Google Sheets API?
