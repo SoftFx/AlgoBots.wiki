@@ -51,23 +51,41 @@ To launch the bot you need:
 
 # How to create Google Service account?
 
+1. Select **Credentials** -> **CREATE CREDENTIALS**;
+
 ![CreateCredentialMenu](https://github.com/SoftFx/AlgoBots/blob/develop/.github/screens/HowToConnectWithGoogleService/CreateCredentialMenu.png)
+
+2. Select **Service account** from the list;
 
 ![CreateServiceAccount](https://github.com/SoftFx/AlgoBots/blob/develop/.github/screens/HowToConnectWithGoogleService/CreateServiceAccountMenu.png)
 
+3. Fill in the required fields in the “Service account details” and click **CREATE AND CONTINUE**. *The fields in “Grant this service account access to project” and “Grant users access to this service account” are optional;
+
 ![CreateAccountDialog](https://github.com/SoftFx/AlgoBots/blob/develop/.github/screens/HowToConnectWithGoogleService/CreateAccountDialog.png)
+
+4. Click **DONE**.
 
 ![CreateAccountDialog2](https://github.com/SoftFx/AlgoBots/blob/develop/.github/screens/HowToConnectWithGoogleService/CreateAccountDialog2.png)
 
 # How to generate a Service credentials file?
 
+1. Add a key for the generated service account by opening the created e-mail;
+
 ![NewAccountTable](https://github.com/SoftFx/AlgoBots/blob/develop/.github/screens/HowToConnectWithGoogleService/NewAccountTable.png)
+
+2. Go to the **KEYS** tab and in “ADD KEY” select **Create new key**;
 
 ![AddKeyMenu](https://github.com/SoftFx/AlgoBots/blob/develop/.github/screens/HowToConnectWithGoogleService/AddKeyMenu.png)
 
+3. Select the **JSON** key type and click **CREATE**;
+
 ![NewCredFile](https://github.com/SoftFx/AlgoBots/blob/develop/.github/screens/HowToConnectWithGoogleService/NewCredFile.png)
 
+4. *The private key will be generated and downloaded automatically*;
+
 ![SaveKeyFile](https://github.com/SoftFx/AlgoBots/blob/develop/.github/screens/HowToConnectWithGoogleService/SaveKeyFile.png)
+
+5. Copy the created e-mail to register it in the configuration file.
 
 # How to setup Google Sheet with Service credentials?
 
