@@ -88,23 +88,23 @@ To launch the bot you need:
 5. Copy the created e-mail to register it in the configuration file.
 
 # How to setup Google Sheet with Service credentials?
-
+1. Copy the created e-mail to register it in the configuration file.
 ![CopyServiceEmail](https://github.com/SoftFx/AlgoBots/blob/develop/.github/screens/HowToConnectWithGoogleService/CopyServiceEmail.png)
 
-1. Go to the document with the bot settings, open the **Share** window (Share button in the upper right corner or **File -> Share-> Share with others**). Insert the e-mail, select the **Editor** rights and click **Share**;
+2. Go to the document with the bot settings, open the **Share** window (Share button in the upper right corner or **File -> Share-> Share with others**). Insert the e-mail, select the **Editor** rights and click **Share**;
 
 ![AddServiceSheet](https://github.com/SoftFx/AlgoBots/blob/develop/.github/screens/HowToConnectWithGoogleService/AddServiceAccToSheet.png)
 
-2. Copy the link to the document with the configuration.
+3. Copy the link to the document with the configuration.
 
 # How to connect Service credentials to Algo bot?
 
-1. Paste the copied link into the SheetLink field in the New Bot Instance window. 
-*The CredsFile parameter is not required for launching the bot, in this case the status will not be written in the configuration file.
+1. Paste the copied link into the **SheetLink** field in the **New Bot Instance** window. 
+*The **CredsFile** parameter is not required for launching the bot, in this case the status will not be written in the configuration file.
 
 ![CopySheetLink](https://github.com/SoftFx/AlgoBots/blob/develop/.github/screens/HowToConnectWithGoogleService/CopySheetLink.png)
 
-2. In the CredsFile field, select the previously automatically downloaded credentials file. 
+2. In the **CredsFile** field, select the previously automatically downloaded credentials file. 
 
 ![SetupWindowLink](https://github.com/SoftFx/AlgoBots/blob/develop/.github/screens/HowToConnectWithGoogleService/SetupWindowWithAccLink.png)
 
