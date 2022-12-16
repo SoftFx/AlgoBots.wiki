@@ -19,8 +19,9 @@ To launch the bot you need:
 
 ![Manage Access](https://github.com/SoftFx/AlgoBots/blob/develop/.github/screens/HowToConnectWithGoogleService/GeneralAccess.PNG)
 
-6. Open the [Google Cloud console](https://console.cloud.google.com/) (Google account must be logged in).
-7. Click **Select a project** -> **NEW PROJECT**.
+6. Open the [Google Cloud console](https://console.cloud.google.com/) (Google account must be logged in);
+7. Click **Select a project** -> **NEW PROJECT**;
+
 ![NewProjectButton](https://github.com/SoftFx/AlgoBots/blob/develop/.github/screens/HowToConnectWithGoogleService/NewProjectButton.png)
 
 8. Fill in the **Project name** field and click **CREATE**.
@@ -28,13 +29,23 @@ To launch the bot you need:
 
 # How to enable Google Sheets API?
 
+1. Select the created project;
+
 ![SelectNewProject](https://github.com/SoftFx/AlgoBots/blob/develop/.github/screens/HowToConnectWithGoogleService/SelectNewProject.png)
+
+2. In the **Navigation** menu, select **APIs & Services** -> **Enabled APIs & Services**;
 
 ![EnableApiNavigation](https://github.com/SoftFx/AlgoBots/blob/develop/.github/screens/HowToConnectWithGoogleService/EnableAPINavigation.png)
 
+3. Click **ENABLE APIS AND SERVICES**;
+
 ![EnableApiMenu](https://github.com/SoftFx/AlgoBots/blob/develop/.github/screens/HowToConnectWithGoogleService/EnableApiMenu.png)
 
+4. In the opened **API** library, select **Google Sheets API**;
+
 ![API store](https://github.com/SoftFx/AlgoBots/blob/develop/.github/screens/HowToConnectWithGoogleService/ApiStore.png)
+
+5. Click **ENABLE**;
 
 ![GoogleSheetsAPI](https://github.com/SoftFx/AlgoBots/blob/develop/.github/screens/HowToConnectWithGoogleService/GoogleSheetsApi.png)
 
