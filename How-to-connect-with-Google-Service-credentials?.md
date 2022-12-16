@@ -6,10 +6,19 @@ To launch the bot you need:
 1. Log in to your Google account;
 2. Open the bot file with the default configuration;
 3. Make a copy of the bot file: **File** -> **Make a copy**.
+
 ![Make a Copy](https://github.com/SoftFx/AlgoBots/blob/develop/.github/screens/HowToConnectWithGoogleService/MakeACopy.PNG)
+
 ![Make a Copy 2](https://github.com/SoftFx/AlgoBots/blob/develop/.github/screens/HowToConnectWithGoogleService/MakeACopy2.PNG)
-Configure access to the bot file: **File -> Share -> Share with others**.
+
+4.Configure access to the bot file: **File -> Share -> Share with others**.
+
 ![Share with others](https://github.com/SoftFx/AlgoBots/blob/develop/.github/screens/HowToConnectWithGoogleService/ShareWithOthers.PNG)
+
+5.In the “General access”, select **Anyone with the link** and the **Viewer** role.
+
+![Manage Access](https://github.com/SoftFx/AlgoBots/blob/develop/.github/screens/HowToConnectWithGoogleService/GeneralAccess.PNG)
+
 ![NewProjectButton](https://github.com/SoftFx/AlgoBots/blob/develop/.github/screens/HowToConnectWithGoogleService/NewProjectButton.png)
 
 ![New project](https://github.com/SoftFx/AlgoBots/blob/develop/.github/screens/HowToConnectWithGoogleService/NewProject.png)
