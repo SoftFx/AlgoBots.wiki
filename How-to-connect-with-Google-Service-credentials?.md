@@ -7,6 +7,7 @@ To launch the bot you need:
 2. Open the bot file with the default configuration;
 3. Make a copy of the bot file: **File** -> **Make a copy**.
 ![Make a Copy](https://github.com/SoftFx/AlgoBots/blob/develop/.github/screens/HowToConnectWithGoogleService/MakeACopy.PNG)
+![Make a Copy 2](https://github.com/SoftFx/AlgoBots/blob/develop/.github/screens/HowToConnectWithGoogleService/MakeACopy2.PNG)
 ![NewProjectButton](https://github.com/SoftFx/AlgoBots/blob/develop/.github/screens/HowToConnectWithGoogleService/NewProjectButton.png)
 
 ![New project](https://github.com/SoftFx/AlgoBots/blob/develop/.github/screens/HowToConnectWithGoogleService/NewProject.png)
