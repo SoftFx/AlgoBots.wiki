@@ -91,19 +91,23 @@ To launch the bot you need:
 
 ![CopyServiceEmail](https://github.com/SoftFx/AlgoBots/blob/develop/.github/screens/HowToConnectWithGoogleService/CopyServiceEmail.png)
 
+1. Go to the document with the bot settings, open the **Share** window (Share button in the upper right corner or **File -> Share-> Share with others**). Insert the e-mail, select the **Editor** rights and click **Share**;
+
 ![AddServiceSheet](https://github.com/SoftFx/AlgoBots/blob/develop/.github/screens/HowToConnectWithGoogleService/AddServiceAccToSheet.png)
+
+2. Copy the link to the document with the configuration.
 
 # How to connect Service credentials to Algo bot?
 
-1. Go to the document with the bot settings, open the **Share** window (Share button in the upper right corner or **File -> Share-> Share with others**). Insert the e-mail, select the **Editor** rights and click **Share**;
+1. Paste the copied link into the SheetLink field in the New Bot Instance window. 
+*The CredsFile parameter is not required for launching the bot, in this case the status will not be written in the configuration file.
 
 ![CopySheetLink](https://github.com/SoftFx/AlgoBots/blob/develop/.github/screens/HowToConnectWithGoogleService/CopySheetLink.png)
 
-2. Copy the link to the document with the configuration;
+2. In the CredsFile field, select the previously automatically downloaded credentials file. 
 
 ![SetupWindowLink](https://github.com/SoftFx/AlgoBots/blob/develop/.github/screens/HowToConnectWithGoogleService/SetupWindowWithAccLink.png)
 
-Paste the copied link into the SheetLink field in the New Bot Instance window. 
-*The CredsFile parameter is not required for launching the bot, in this case the status will not be written in the configuration file.
+3. Launch the bot.
 
 ![SetCredFile](https://github.com/SoftFx/AlgoBots/blob/develop/.github/screens/HowToConnectWithGoogleService/SetCredFileInSetup.png)
