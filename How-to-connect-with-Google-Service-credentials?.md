@@ -5,17 +5,17 @@
 To launch the bot you need:
 1. Log in to your Google account;
 2. Open the bot file with the [default configuration](https://docs.google.com/spreadsheets/d/1obLsSavQ6pHnJiQDTDvvBAH3imC9BksAYKd7EzLaWkk/edit#gid=0);
-3. Make a copy of the bot file: **File** -> **Make a copy**.
+3. Make a copy of the bot file: **File** -> **Make a copy**;
 
 ![Make a Copy](https://github.com/SoftFx/AlgoBots/blob/develop/.github/screens/HowToConnectWithGoogleService/MakeACopy.PNG)
 
 ![Make a Copy 2](https://github.com/SoftFx/AlgoBots/blob/develop/.github/screens/HowToConnectWithGoogleService/MakeACopy2.PNG)
 
-4. Configure access to the bot file: **File -> Share -> Share with others**.
+4. Configure access to the bot file: **File -> Share -> Share with others**;
 
 ![Share with others](https://github.com/SoftFx/AlgoBots/blob/develop/.github/screens/HowToConnectWithGoogleService/ShareWithOthers.PNG)
 
-5. In the “General access”, select **Anyone with the link** and the **Viewer** role.
+5. In the “General access”, select **Anyone with the link** and the **Viewer** role;
 
 ![Manage Access](https://github.com/SoftFx/AlgoBots/blob/develop/.github/screens/HowToConnectWithGoogleService/GeneralAccess.PNG)
 
@@ -45,7 +45,7 @@ To launch the bot you need:
 
 ![API store](https://github.com/SoftFx/AlgoBots/blob/develop/.github/screens/HowToConnectWithGoogleService/ApiStore.png)
 
-5. Click **ENABLE**;
+5. Click **ENABLE**.
 
 ![GoogleSheetsAPI](https://github.com/SoftFx/AlgoBots/blob/develop/.github/screens/HowToConnectWithGoogleService/GoogleSheetsApi.png)
 
@@ -88,26 +88,26 @@ To launch the bot you need:
 5. Copy the created e-mail to register it in the configuration file.
 
 # How to setup Google Sheet with Service credentials?
-1. Copy the created e-mail to register it in the configuration file.
+1. Copy the created e-mail to register it in the configuration file;
 ![CopyServiceEmail](https://github.com/SoftFx/AlgoBots/blob/develop/.github/screens/HowToConnectWithGoogleService/CopyServiceEmail.png)
 
-2. Go to the document with the bot settings, open the **Share** window (Share button in the upper right corner or **File -> Share-> Share with others**). Insert the e-mail, select the **Editor** rights and click **Share**;
+2. Go to the document with the bot settings, open the **Share** window (Share button in the upper right corner or **File -> Share-> Share with others**). Insert the e-mail, select the **Editor** rights and click **Share**.
 
 ![AddServiceSheet](https://github.com/SoftFx/AlgoBots/blob/develop/.github/screens/HowToConnectWithGoogleService/AddServiceAccToSheet.png)
 
-3. Copy the link to the document with the configuration.
-
 # How to connect Service credentials to Algo bot?
 
-1. Paste the copied link into the **SheetLink** field in the **New Bot Instance** window. 
-*The **CredsFile** parameter is not required for launching the bot, in this case the status will not be written in the configuration file.
+1. Copy the link to the document with the configuration;
 
 ![CopySheetLink](https://github.com/SoftFx/AlgoBots/blob/develop/.github/screens/HowToConnectWithGoogleService/CopySheetLink.png)
 
-2. In the **CredsFile** field, select the previously automatically downloaded credentials file. 
+2. Paste the copied link into the **SheetLink** field in the **New Bot Instance** window. 
+*The **CredsFile** parameter is not required for launching the bot, in this case the status will not be written in the configuration file;
 
 ![SetupWindowLink](https://github.com/SoftFx/AlgoBots/blob/develop/.github/screens/HowToConnectWithGoogleService/SetupWindowWithAccLink.png)
 
-3. Launch the bot.
+3. In the **CredsFile** field, select the previously automatically downloaded credentials file;
 
 ![SetCredFile](https://github.com/SoftFx/AlgoBots/blob/develop/.github/screens/HowToConnectWithGoogleService/SetCredFileInSetup.png)
+
+4. Launch the bot.
