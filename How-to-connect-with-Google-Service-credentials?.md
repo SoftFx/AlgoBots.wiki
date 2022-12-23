@@ -85,10 +85,9 @@ To launch the bot you need:
 
 ![SaveKeyFile](https://github.com/SoftFx/AlgoBots/blob/develop/.github/screens/HowToConnectWithGoogleService/SaveKeyFile.png)
 
-5. Copy the created e-mail to register it in the configuration file.
-
 # How to setup Google Sheet with Service credentials?
 1. Copy the created e-mail to register it in the configuration file;
+
 ![CopyServiceEmail](https://github.com/SoftFx/AlgoBots/blob/develop/.github/screens/HowToConnectWithGoogleService/CopyServiceEmail.png)
 
 2. Go to the document with the bot settings, open the **Share** window (Share button in the upper right corner or **File -> Share-> Share with others**). Insert the e-mail, select the **Editor** rights and click **Share**.
