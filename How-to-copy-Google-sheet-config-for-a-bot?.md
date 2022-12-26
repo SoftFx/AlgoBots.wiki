@@ -3,8 +3,8 @@ Some Algo bots use Google Sheets to work (ex. [100YearPortfolio bot](https://git
 
 # Copy Default Sheets
 First of all you need to copy default config:
-1. [Log in](https://myaccount.google.com/) to your Google account.
-2. Open the bot file with the default configuration. (Если будете добавлять линку на дефолтный конфиг, то лучше ее добавить для слов default configuration)
+1. [Log in](https://myaccount.google.com/) to your Google account;
+2. Open the bot file with the [default configuration](https://docs.google.com/spreadsheets/d/1ZsGQNKJPx-6uD1zk2xgob47NaAbp7BRLplIflFuM2XU/edit#gid=0);
 3. Make a copy of the bot file: **File -> Make a copy**.
 
 ![Make a copy](https://github.com/SoftFx/AlgoBots/blob/develop/.github/screens/HowToCopySheetConfigForABot/CopySheet.png)
